@@ -25,13 +25,13 @@ The game features a green snake that moves using keyboard arrow keys and collect
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/snake-game-pygame.git
+git clone https://github.com/jatinkr1/snake-game.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd snake-game-pygame
+cd snake-game
 ```
 
 **3. Install Pygame**
