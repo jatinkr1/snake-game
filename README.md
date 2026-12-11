@@ -1,46 +1,57 @@
 # 🐍 Snake Game using Python & Pygame
 
-A simple Snake Game built using **Python** and the **Pygame** library. This project is designed for beginners who want to explore basic game development using Python.
+A simple and beginner-friendly Snake Game developed using **Python** and the **Pygame** library. This project demonstrates the basics of 2D game development, keyboard controls, random food generation, and collision detection.
 
 ## 🎮 About the Project
 
-The game features a green snake that moves using keyboard arrow keys and collects red food to increase the score. The game ends when the snake hits the screen boundaries.
+The game features a green snake that moves around a black game window using keyboard arrow keys. The player collects red food to increase their score. The game ends when the snake hits any boundary of the window.
 
 ## ✨ Features
 
 - Simple and beginner-friendly gameplay.
-- Keyboard-based movement controls.
+- Keyboard-based snake movement.
 - Random food generation.
 - Score tracking system.
 - Wall collision detection.
 - Basic 2D graphics using Pygame.
+- Real-time game screen updates.
 
 ## 🛠️ Technologies Used
 
-- Python
-- Pygame
+- **Python** – Core programming language.
+- **Pygame** – Library used for game development.
+- **Random Module** – Generates random food positions.
 
-## 📦 Installation
+## 📂 Project Structure
 
-**1. Clone the repository**
+```text
+snake-game/
+│
+├── snake_game.py
+└── README.md
+```
+
+## 📦 Installation and Setup
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/jatinkr1/snake-game.git
 ```
 
-**2. Navigate to the project directory**
+### 2. Navigate to the Project Directory
 
 ```bash
 cd snake-game
 ```
 
-**3. Install Pygame**
+### 3. Install Pygame
 
 ```bash
 pip install pygame
 ```
 
-**4. Run the game**
+### 4. Run the Game
 
 ```bash
 python snake_game.py
@@ -57,18 +68,32 @@ python snake_game.py
 
 ## 📸 Game Preview
 
-The game features a black background, green snake, red food, and a live score display.
+The game includes:
+- Black background.
+- Green snake.
+- Red food.
+- Live score display.
 
-## 📚 Learning Outcomes
+## 📚 Concepts Learned
 
 Through this project, I explored:
 
 - Python programming fundamentals.
-- Pygame library and game window creation.
-- Keyboard event handling.
+- Pygame initialization and game window creation.
+- Game loops and event handling.
+- Keyboard input detection.
+- Coordinate-based movement.
 - Random number generation.
 - Basic collision detection.
-- Game loops and frame rate control.
+- Display rendering and frame rate control.
+
+## 🚀 Future Improvements
+
+- Add a growing snake body.
+- Implement self-collision detection.
+- Add a restart option.
+- Increase game speed as the score increases.
+- Add sound effects and background music.
 
 ## 👨‍💻 Author
 
@@ -80,4 +105,4 @@ B.Tech CSE | NIT Delhi
 
 ---
 
-⭐ If you like this project, feel free to star the repository!
+⭐ If you like this project, consider giving the repository a star!
